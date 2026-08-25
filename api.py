@@ -9,7 +9,7 @@ model = joblib.load("logistic.pkl")
 
 @app.get("/")
 def test():
-    return {"message": "API is working"}
+    return {"ok": "API is working"}
 
 
 @app.post("/predict")
